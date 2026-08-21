@@ -71,5 +71,5 @@ Current planned improvements include:
 
 For the complete and most current history of changes, refer to:
 
-**[`[CHANGELOG.md](https://chatgpt.com/blob/main/CHANGELOG.md)`](../blob/main/CHANGELOG.md)**
+**[`[CHANGELOG.md](https://github.com/K-Viola28/Lucent-Cycle/blob/main/CHANGELOG.md`](../blob/main/CHANGELOG.md)**
 
