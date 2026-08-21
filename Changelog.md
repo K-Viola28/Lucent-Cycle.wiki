@@ -2,7 +2,7 @@
 
 This page provides an overview of significant changes made to Lucent Cycle across its development.
 
-Detailed version history is maintained in the repository's [`[CHANGELOG.md](https://chatgpt.com/blob/main/CHANGELOG.md)`](../blob/main/CHANGELOG.md).
+Detailed version history is maintained in the repository's [`[CHANGELOG.md](https://github.com/K-Viola28/Lucent-Cycle/blob/main/CHANGELOG.md)`](../blob/main/CHANGELOG.md).
 
 ## Versioning
 
